@@ -1,0 +1,8 @@
+# Arquivos de sistema do Windows/Mac
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pastas e arquivos zipados (para não subir a extensão empacotada pro GitHub por engano)
+*.zip
+*.crx
