@@ -1,6 +1,6 @@
 # 💥 ShotLink_Buster
 
-O **ShotLink_Buster** é uma extensão de navegador (baseada no Manifest V3 do Chromium) construída para burlar encurtadores de links irritantes, anulando temporizadores artificiais e revelando botões ocultos em tempo real.
+O **ShortLink Buster** é uma extensão de navegador (baseada no Manifest V3 do Chromium) construída como uma tentativa de burlar encurtadores de links irritantes, buscando anular temporizadores artificiais e revelar botões ocultos em tempo real.
 
 ## 🚀 Como Funciona
 
@@ -26,3 +26,5 @@ Este projeto foi desenvolvido estritamente com **fins educacionais** para demons
 O criador deste código **não se responsabiliza** pelo uso indevido da ferramenta, nem por eventuais violações de termos de serviço de sites de terceiros, perdas de receita de plataformas, bloqueios de IP ou quaisquer danos diretos e indiretos causados pela sua utilização.
 
 O uso desta extensão e a navegação em sites de terceiros são de inteira responsabilidade do usuário final.
+
+## Author: Francisco C. Neto

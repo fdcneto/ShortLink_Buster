@@ -1,19 +1,20 @@
 {
-    "manifest_version": 3,
-    "name": "ShortLink_Buster",
-    "version": "1.0.0",
-    "Uma tentativa de anular temporizadores e revelar links ocultos.",
-    "permissions": [
-        "storage"
-    ],
-    "action": {
-        "default_popup": "popup/popup.html",
-        "default_title": "Abrir o Arsenal do Buster"
-    },
-    "content_scripts": [
-        {
-            "matches": ["<all_urls>"],
-            "js": ["script/content.js"]
-        }
-    ]
+  "manifest_version": 3,
+  "name": "ShortLink Buster",
+  "version": "1.0.0",
+  "author": "Francisco C. Neto",
+  "description": "Uma tentativa de anular temporizadores e revelar links ocultos.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Abrir o Arsenal do Buster"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["scripts/content.js"]
+    }
+  ]
 }

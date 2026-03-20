@@ -1,0 +1,30 @@
+/* Estilo do Botão de Raio-X */
+.btn-raiox {
+    margin-top: 15px;
+    background-color: #ff00ff; /* Magenta choque! */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.btn-raiox:hover {
+    background-color: #d100d1;
+}
+
+.btn-raiox:disabled {
+    background-color: #555;
+    color: #888;
+    cursor: not-allowed;
+}
+
+.dica {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: 5px;
+}

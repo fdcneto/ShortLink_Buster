@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShortLink Buster</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>ShortLink Buster 💥</h2>
+
+        <label class="switch" for="toggleBypass">
+            <input type="checkbox" id="toggleBypass" aria-label="Ativar ou desativar o ShortLink Buster">
+            <span class="slider"></span>
+        </label>
+
+        <p id="statusText">Carregando...</p>
+
+        <button id="btnRaioX" class="btn-raiox" disabled>☢️ Ativar Raio-X</button>
+        <p class="dica">Use o Raio-X apenas se o botão de download estiver escondido.</p>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
