@@ -24,6 +24,38 @@ function modoFurtivo() {
         }, 500);
     }
 
+    // Vacina Específica: ModsFire
+    if (window.location.hostname.includes("modsfire.com")) {
+        console.log("🔥 Buster atacando o ModsFire...");
+        
+        const ataqueModsfire = setInterval(() => {
+            // Procura pela classe exata que você descobriu ou por links/botões genéricos
+            const elementos = document.querySelectorAll('.download-button, a, button');
+            
+            for (let el of elementos) {
+                const texto = el.innerText.toLowerCase();
+                
+                // Agora incluímos o "generate link" no nosso radar!
+                if (texto.includes('generate link') || texto.includes('download file') || texto.includes('free download') || texto.includes('download link')) {
+                    
+                    // Evita clicar no mesmo botão repetidamente se o site estiver carregando
+                    if (!el.classList.contains('buster-clicado')) {
+                        console.log("⚔️ Clicando automaticamente no botão:", texto);
+                        el.classList.add('buster-clicado'); // Marca para não clicar 2x no mesmo segundo
+                        el.click(); 
+                    }
+                    
+                    // Se o botão finalmente cuspir o link real, a gente pega e foge!
+                    if (el.href && !el.href.includes('javascript') && !el.href.includes('#')) {
+                        console.log("🎯 Link final capturado!");
+                        clearInterval(ataqueModsfire);
+                        window.location.href = el.href;
+                    }
+                }
+            }
+        }, 1500); 
+    }
+
     // A Limpeza Universal (Remove só iframes chatos e tenta decodificar links, mas não pinta nada)
     setInterval(() => {
         document.querySelectorAll('iframe, .overlay').forEach(el => el.remove());
