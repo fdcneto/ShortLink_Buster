@@ -1,4 +1,4 @@
-# 💥 ShotLink_Buster
+# 💥 ShortLink Buster
 
 O **ShortLink Buster** é uma extensão de navegador (baseada no Manifest V3 do Chromium) construída como uma tentativa de burlar encurtadores de links irritantes, buscando anular temporizadores artificiais e revelar botões ocultos em tempo real.
 
